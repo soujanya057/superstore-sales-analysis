@@ -36,7 +36,7 @@ Python (pandas), Excel (PivotTables), SQL (MySQL), Power BI, DAX
 - **Central has the weakest margin:** Its margin is 7.9%, with the highest average discount (24.1%). Its heavy-discount lines lose about 52K, more than its total profit of about 40K.
 - **Discounts don't explain every loss:** Binders have the highest average discount (36.9%) and still earn about 31K, while Supplies lose money with only a 7.6% average discount.
 
-The full write-up is in [Insights.md](Insights.md).
+The full write-up is in [report/Insights.md](report/Insights.md).
 
 ## How to Reproduce
 1. Run `pip install pandas xlrd`
